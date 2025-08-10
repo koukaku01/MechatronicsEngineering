@@ -1,0 +1,7 @@
+koukaku01 行客 Thu Apr 17 21:05:38 2025 +0100 [refactor]: update version to 1.3.0 and enhance maze input validation, optimize functions
+koukaku01 行客 Thu Apr 17 13:39:46 2025 +0100 [refactor]: update maze solver constants and unify character retrieval function
+koukaku01 行客 Thu Apr 17 12:28:10 2025 +0100 Merge pull request #1 from EEEN10242/refactor-with-struct
+koukaku01 行客 Thu Apr 17 12:24:00 2025 +0100 [refactor]: v1.2.0 update version number and improve function visibility in maze solver
+koukaku01 行客 Wed Apr 16 22:43:26 2025 +0100 [refactor]: v1.2.0 update position handling in maze solver to use Position struct
+koukaku01 行客 Wed Apr 16 21:22:20 2025 +0100 [refactor]: v1.1.0 with improved direction handling and code structure
+koukaku01 行客 Wed Apr 16 19:30:35 2025 +0100 [feat] v1.0.0
